@@ -1,0 +1,82 @@
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  overflow: hidden;
+}
+
+.messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #f7f7fa;
+}
+
+.messageRowUser {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.messageRowAssistant {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.bubbleUser {
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: #0078fe;
+  color: #fff;
+  max-width: 70%;
+  font-size: 15px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  word-break: break-word;
+}
+
+.bubbleAssistant {
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: #e5e5ea;
+  color: #222;
+  max-width: 70%;
+  font-size: 15px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  word-break: break-word;
+}
+
+.form {
+  display: flex;
+  border-top: 1px solid #eee;
+  padding: 12px;
+  background: #fff;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 18px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  margin-right: 8px;
+}
+
+.button {
+  padding: 0 18px;
+  border-radius: 18px;
+  border: none;
+  background: #0078fe;
+  color: #fff;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
